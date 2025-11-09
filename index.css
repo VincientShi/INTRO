@@ -1,0 +1,215 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+  background: radial-gradient(circle at top left, #1c1c1f, #0f0f10);
+  color: #f5f5f5;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+  padding-bottom: 40px;
+  overflow-x: hidden;
+  position: relative;
+  height: 100vh;
+}
+
+/* ===== Sparkle Background ===== */
+#sparkles {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.sparkle {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: radial-gradient(circle, #d7c5ff 0%, transparent 70%);
+  border-radius: 50%;
+  opacity: 0.7;
+  animation: sparkleFloat 10s infinite ease-in-out;
+}
+
+@keyframes sparkleFloat {
+  0% { transform: translateY(0) scale(1); opacity: 0.7; }
+  50% { transform: translateY(-40px) scale(1.3); opacity: 0.3; }
+  100% { transform: translateY(0) scale(1); opacity: 0.7; }
+}
+
+/* ===== Glow Keyframes ===== */
+@keyframes pulseGlow {
+  0% { box-shadow: 0 0 8px #9a7bff, 0 0 16px #6e59c3; }
+  50% { box-shadow: 0 0 16px #bfaeff, 0 0 32px #7b63ff; }
+  100% { box-shadow: 0 0 8px #9a7bff, 0 0 16px #6e59c3; }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-5px); }
+}
+
+@keyframes textGlow {
+  0%, 100% { text-shadow: 0 0 5px #a48bff, 0 0 10px #7b63ff; }
+  50% { text-shadow: 0 0 10px #bfaeff, 0 0 20px #a48bff; }
+}
+
+/* ===== Header ===== */
+.banner {
+  background: linear-gradient(145deg, #cfcfcf, #a3a3a3);
+  border-radius: 15px 15px 0 0;
+  padding: 20px;
+  text-align: center;
+  width: 90%;
+  max-width: 700px;
+  border: 2px solid #bbaaff;
+  animation: pulseGlow 3s infinite;
+  z-index: 2;
+  position: relative;
+}
+
+.banner h1 {
+  color: #6e59c3;
+  font-size: 2rem;
+  letter-spacing: 2px;
+  animation: textGlow 3s infinite;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  color: #312d40;
+  background: linear-gradient(145deg, #d8d8d8, #a5a5a5);
+  border: 1px solid #bbaaff;
+  margin: 0 8px;
+  padding: 6px 14px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background: #6e59c3;
+  color: white;
+  box-shadow: 0 0 8px #a48bff;
+}
+
+/* ===== Main Card ===== */
+.card {
+  background: linear-gradient(180deg, #2a2a2f, #1b1b1f);
+  border: 2px solid #a48bff;
+  border-radius: 0 0 15px 15px;
+  padding: 20px;
+  width: 90%;
+  max-width: 700px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.6);
+  animation: float 4s ease-in-out infinite;
+  position: relative;
+  z-index: 2;
+}
+
+/* ===== Welcome Section ===== */
+.welcome h2 {
+  color: #bbaaff;
+  text-align: center;
+  border-bottom: 2px solid #6e59c3;
+  padding-bottom: 5px;
+  letter-spacing: 1px;
+  animation: textGlow 2.5s infinite;
+}
+
+/* ===== Profile Section ===== */
+.profile {
+  display: flex;
+  align-items: center;
+  margin: 25px 0;
+}
+
+.pfp {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 3px solid #a48bff;
+  margin-right: 20px;
+  background: linear-gradient(145deg, #cfcfcf, #9a9a9a);
+  box-shadow: 0 0 15px rgba(164,139,255,0.4);
+  animation: pulseGlow 4s infinite;
+}
+
+.info h3 {
+  color: #bbaaff;
+  margin: 0;
+  animation: textGlow 3s infinite;
+}
+
+.info p {
+  color: #ccc;
+  margin: 5px 0 10px 0;
+}
+
+/* ===== Links ===== */
+.links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.links li {
+  margin: 5px 0;
+}
+
+.links a {
+  color: #a48bff;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.links a:hover {
+  color: white;
+  text-shadow: 0 0 6px #a48bff;
+}
+
+/* ===== Content Section ===== */
+.content {
+  background: linear-gradient(145deg, #24242a, #1a1a1f);
+  border: 1px solid #6e59c3;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: inset 0 1px 4px rgba(255,255,255,0.05);
+  animation: pulseGlow 6s infinite alternate;
+}
+
+.content h3, .content h4 {
+  color: #bbaaff;
+  text-shadow: 0 0 5px #7b63ff;
+}
+
+.content ul {
+  list-style: none;
+  padding: 0;
+}
+
+.content li {
+  margin: 8px 0;
+  color: #ddd;
+}
+
+/* ===== Footer ===== */
+footer {
+  color: #888;
+  margin-top: 25px;
+  font-size: 0.9rem;
+  text-align: center;
+  text-shadow: 0 0 4px #000;
+  animation: textGlow 4s infinite;
+  z-index: 2;
+  position: relative;
+}

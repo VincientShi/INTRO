@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>||✖️🚬||</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="sparkles"></div>
+
+  <header class="banner">
+    <h1>All about Mari !</h1>
+    <nav>
+      <a href="#">dih</a>
+    </nav>
+  </header>
+
+  <main class="card">
+    <section class="welcome">
+      <h2>All about Rayi</h2>
+    </section>
+
+    <div class="profile">
+      <img src="https://i.pinimg.com/736x/3e/71/c5/3e71c57505538956beff7716bf01accb.jpg" alt="Profile Icon" class="pfp" />
+      <div class="info">
+        <h3>Marayie/Sayme</h3>
+        <p>15 ✦ she/her</p>
+        <ul class="links">
+          <li><a href="https://rick.nerial.uk">DO NOT CLICK !!</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <section class="content">
+      <h3>About</h3>
+      <p>A writer and artist! || ISTJ || dms are always open! <3</p>
+
+      <h4>Interests</h4>
+      <ul>
+        <li>⚙️ Dr. stone </li>
+        <li>💎 Alien stage </li>
+        <li>🌌 Ranfren </li>		
+        <li>🚬 Jojo's bizarre adventure</li>    
+        <li>📚 The Eddie flynn book series </li>
+        <li>✖️ Science (especially astronomy, astrophysics, chemistry, forensic science, and marine biology !) </li>		
+        <li>🎧 Bands such as queen, foo fighters, Tv girl, Dio, and red hot chili peppers </li>    
+      </ul>
+
+      <h4>DNI / BYF</h4>
+      <ul>
+        <li>🚫 Homophobic, Transphobic, Xenophobic, Islamophobic, etc.</li>
+        <li>🚫 Pedophile, Sexualizes Minors, Jokes About R4pe, etc.</li>
+        <li>🚫 Racist, Sexist, Ableist, Discrimination, etc.</li>
+        <li>🚫 Invalidates A Person's Pronouns / Gender / Identity</li>
+        <li>ALL OF THESE ARE NOT COOL!! If you support or do any of these dni vrah✌️</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with love, stupid html, and css by Mari</p>
+  </footer>
+
+  <script>
+    const sparkleContainer = document.getElementById('sparkles');
+    for (let i = 0; i < 60; i++) {
+      const sparkle = document.createElement('div');
+      sparkle.classList.add('sparkle');
+      sparkle.style.left = Math.random() * 100 + 'vw';
+      sparkle.style.top = Math.random() * 100 + 'vh';
+      sparkle.style.animationDelay = Math.random() * 5 + 's';
+      sparkle.style.animationDuration = 6 + Math.random() * 6 + 's';
+      sparkleContainer.appendChild(sparkle);
+    }
+  </script>
+</body>
+</html>
